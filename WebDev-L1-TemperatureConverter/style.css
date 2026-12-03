@@ -1,0 +1,139 @@
+:root {
+  --background: #f1efff;
+  --card: #ffffff;
+  --ink: #252344;
+  --muted: #6e6b83;
+  --accent: #6554d9;
+  --accent-dark: #4f40bd;
+  --border: #e5e2f2;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  align-items: center;
+  background:
+    radial-gradient(circle at 15% 15%, #dcd6ff 0, transparent 28%),
+    radial-gradient(circle at 85% 85%, #d8efff 0, transparent 28%),
+    var(--background);
+  color: var(--ink);
+  display: flex;
+  font-family: Arial, Helvetica, sans-serif;
+  justify-content: center;
+  line-height: 1.5;
+  margin: 0;
+  min-height: 100vh;
+  padding: 24px;
+}
+
+.converter {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  box-shadow: 0 22px 60px #30246a1a;
+  max-width: 480px;
+  padding: 38px;
+  width: 100%;
+}
+
+.eyebrow,
+.result-label {
+  color: var(--accent);
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.13em;
+}
+
+h1 {
+  font-size: clamp(2.3rem, 8vw, 3.4rem);
+  letter-spacing: -0.05em;
+  line-height: 1.05;
+  margin: 12px 0;
+}
+
+h1 span {
+  color: var(--accent);
+}
+
+.intro {
+  color: var(--muted);
+  margin-bottom: 28px;
+}
+
+form {
+  display: grid;
+  gap: 10px;
+}
+
+label {
+  font-size: 0.92rem;
+  font-weight: 700;
+  margin-top: 8px;
+}
+
+input,
+select {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  color: var(--ink);
+  font: inherit;
+  padding: 13px 14px;
+  width: 100%;
+}
+
+input:focus,
+select:focus {
+  border-color: var(--accent);
+  outline: 3px solid #6554d926;
+}
+
+button {
+  background: var(--accent);
+  border: 0;
+  border-radius: 9px;
+  color: #fff;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 700;
+  margin-top: 14px;
+  padding: 14px;
+}
+
+button:hover {
+  background: var(--accent-dark);
+}
+
+.result {
+  background: #f5f3ff;
+  border: 1px solid #e9e5ff;
+  border-radius: 12px;
+  margin-top: 24px;
+  min-height: 100px;
+  padding: 16px;
+}
+
+.result-label {
+  margin: 0 0 8px;
+}
+
+#result-value {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.formula {
+  color: var(--muted);
+  font-size: 0.85rem;
+  margin-bottom: 0;
+  min-height: 1.3em;
+}
+
+@media (max-width: 500px) {
+  .converter {
+    padding: 26px 22px;
+  }
+}
